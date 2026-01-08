@@ -1,0 +1,351 @@
+/* Garage List Styles */
+.garage-header {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.garage-title {
+  text-align: center;
+  font-weight: 700;
+}
+
+.title-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.garage-icon {
+  font-size: 1.5rem;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.garage-content {
+  --background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 0;
+}
+
+/* Garage Stats */
+.garage-stats {
+  padding: 16px;
+  background: white;
+  margin: 0 16px 16px 16px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card {
+  text-align: center;
+  padding: 16px 8px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card.available {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  border-color: #28a745;
+}
+
+.stat-card.sold {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+  border-color: #dc3545;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.stat-card.available .stat-number {
+  color: #155724;
+}
+
+.stat-card.sold .stat-number {
+  color: #721c24;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Garage Grid */
+.garage-grid {
+  padding: 0 16px 80px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Empty Garage State */
+.empty-garage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 16px;
+  opacity: 0.6;
+}
+
+.empty-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6c757d;
+  margin-bottom: 8px;
+}
+
+.empty-subtitle {
+  font-size: 1rem;
+  color: #adb5bd;
+  font-weight: 500;
+}
+
+/* Error Message */
+.error-message {
+  padding: 20px;
+  text-align: center;
+  background: #f8d7da;
+  margin: 16px;
+  border-radius: 12px;
+  border: 1px solid #f5c6cb;
+}
+
+/* Add Car FAB */
+.add-car-fab {
+  margin: 16px;
+}
+
+.fab-button {
+  --background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  --background-activated: linear-gradient(135deg, #2980b9 0%, #1f618d 100%);
+  --box-shadow: 0 4px 16px rgba(52, 152, 219, 0.4);
+  --border-radius: 16px;
+  width: 56px;
+  height: 56px;
+  transition: all 0.3s ease;
+}
+
+.fab-button:hover {
+  --box-shadow: 0 6px 20px rgba(52, 152, 219, 0.6);
+  transform: scale(1.05);
+}
+
+.fab-button:active {
+  transform: scale(0.95);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .garage-content {
+    --background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+  }
+  
+  .garage-stats {
+    background: #34495e;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  .stat-card {
+    background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  .stat-card.available {
+    background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+  }
+  
+  .stat-card.sold {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  }
+  
+  .stat-number {
+    color: #ecf0f1;
+  }
+  
+  .stat-card.available .stat-number {
+    color: white;
+  }
+  
+  .stat-card.sold .stat-number {
+    color: white;
+  }
+  
+  .stat-label {
+    color: #bdc3c7;
+  }
+  
+  .empty-title {
+    color: #bdc3c7;
+  }
+  
+  .empty-subtitle {
+    color: #95a5a6;
+  }
+  
+  .error-message {
+    background: #2c3e50;
+    border-color: #e74c3c;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .garage-stats {
+    margin: 0 12px 12px 12px;
+    padding: 12px;
+  }
+  
+  .stat-card {
+    padding: 12px 6px;
+  }
+  
+  .stat-number {
+    font-size: 1.5rem;
+  }
+  
+  .stat-label {
+    font-size: 0.7rem;
+  }
+  
+  .garage-grid {
+    padding: 0 12px 80px 12px;
+    gap: 12px;
+  }
+  
+  .empty-garage {
+    padding: 40px 16px;
+  }
+  
+  .empty-icon {
+    font-size: 3rem;
+  }
+  
+  .empty-title {
+    font-size: 1.2rem;
+  }
+  
+  .empty-subtitle {
+    font-size: 0.9rem;
+  }
+}
+
+/* Animation for stats cards */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stat-card {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.stat-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.stat-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.stat-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* Network Status */
+.network-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.network-status ion-icon {
+  font-size: 1.2rem;
+}
+
+/* Pending Sync */
+.pending-sync {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Filter Container */
+.filter-container {
+  padding: 8px 16px;
+}
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding-bottom: 8px;
+}
+
+.filter-chips ion-chip {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-chips ion-chip:hover {
+  transform: scale(1.05);
+}
+
+/* Car Wrapper with Sync Badge */
+.car-wrapper {
+  position: relative;
+}
+
+.sync-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  font-size: 0.7rem;
+  padding: 4px 8px;
+}
+
+/* End Message */
+.end-message {
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+.end-message p {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+

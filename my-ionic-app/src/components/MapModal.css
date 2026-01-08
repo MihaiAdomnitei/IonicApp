@@ -1,0 +1,138 @@
+/* Leaflet Map Styles for Ionic Modal */
+
+/* Ensure map container has proper dimensions */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 1;
+  background: #ddd;
+  position: relative;
+}
+
+/* Fix for Leaflet tiles and layers */
+.leaflet-pane,
+.leaflet-tile,
+.leaflet-marker-icon,
+.leaflet-marker-shadow,
+.leaflet-tile-container,
+.leaflet-pane > svg,
+.leaflet-pane > canvas,
+.leaflet-zoom-box,
+.leaflet-image-layer,
+.leaflet-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* Ensure tiles are visible */
+.leaflet-tile {
+  filter: inherit;
+  visibility: inherit;
+  opacity: 1;
+}
+
+.leaflet-tile-loaded {
+  visibility: inherit;
+  opacity: 1;
+}
+
+/* Marker visibility */
+.leaflet-marker-icon,
+.leaflet-marker-shadow {
+  display: block;
+}
+
+/* Ensure panes are visible */
+.leaflet-map-pane {
+  z-index: 400;
+}
+
+.leaflet-tile-pane {
+  z-index: 200;
+}
+
+.leaflet-overlay-pane {
+  z-index: 400;
+}
+
+.leaflet-shadow-pane {
+  z-index: 500;
+}
+
+.leaflet-marker-pane {
+  z-index: 600;
+}
+
+.leaflet-tooltip-pane {
+  z-index: 650;
+}
+
+.leaflet-popup-pane {
+  z-index: 700;
+}
+
+/* Leaflet controls positioning */
+.leaflet-control-container {
+  position: relative;
+  z-index: 800;
+}
+
+.leaflet-top,
+.leaflet-bottom {
+  position: absolute;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.leaflet-top {
+  top: 0;
+}
+
+.leaflet-bottom {
+  bottom: 0;
+}
+
+.leaflet-left {
+  left: 0;
+}
+
+.leaflet-right {
+  right: 0;
+}
+
+/* Enable pointer events for controls */
+.leaflet-control {
+  pointer-events: auto;
+}
+
+/* Fix zoom controls */
+.leaflet-top.leaflet-left {
+  left: 10px;
+  top: 10px;
+}
+
+/* Ensure attribution is visible but not obtrusive */
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 0 5px;
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+/* Fix for Ionic Modal - ensure full height */
+ion-modal ion-content {
+  --background: transparent;
+}
+
+ion-modal .leaflet-container {
+  min-height: 100vh;
+  max-height: 100vh;
+}
+
+/* Ensure the map div takes full space */
+div[style*="position: absolute"][style*="top: 0"][style*="bottom: 0"] .leaflet-container {
+  width: 100vw !important;
+  height: 100vh !important;
+}

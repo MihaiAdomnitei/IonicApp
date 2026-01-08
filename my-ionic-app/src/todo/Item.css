@@ -1,0 +1,244 @@
+/* Garage Car Card Styles */
+.garage-car-card {
+  margin: 12px 16px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.garage-car-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.garage-car-card:active {
+  transform: translateY(0);
+}
+
+/* Car Header */
+.car-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.car-icon {
+  font-size: 2.5rem;
+  min-width: 50px;
+  text-align: center;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.car-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.car-brand-model {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.car-year {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.car-status {
+  flex-shrink: 0;
+}
+
+.status-chip {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Car Price */
+.car-price {
+  text-align: center;
+  margin: 16px 0;
+  padding: 12px;
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3);
+}
+
+.price-text {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: white;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Car Details */
+.car-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: rgba(52, 152, 219, 0.05);
+  border-radius: 8px;
+  border-left: 3px solid #3498db;
+}
+
+.detail-icon {
+  color: #3498db;
+  font-size: 1.1rem;
+  min-width: 20px;
+}
+
+.detail-text {
+  font-size: 0.9rem;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .garage-car-card {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  .car-brand-model {
+    color: #ecf0f1;
+  }
+  
+  .car-year {
+    color: #bdc3c7;
+  }
+  
+  .detail-text {
+    color: #ecf0f1;
+  }
+  
+  .detail-row {
+    background: rgba(52, 152, 219, 0.1);
+    border-left-color: #5dade2;
+  }
+  
+  .detail-icon {
+    color: #5dade2;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .garage-car-card {
+    margin: 8px 12px;
+  }
+  
+  .car-details {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .car-icon {
+    font-size: 2rem;
+    min-width: 40px;
+  }
+  
+  .car-brand-model {
+    font-size: 1.2rem;
+  }
+  
+  .price-text {
+    font-size: 1.5rem;
+  }
+}
+
+/* Animation for card appearance */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.garage-car-card {
+  animation: slideInUp 0.4s ease-out;
+}
+
+/* Photo Thumbnail */
+.car-photo-thumbnail {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  min-width: 60px;
+  border: 2px solid #3498db;
+  transition: all 0.3s ease;
+}
+
+.car-photo-thumbnail:hover {
+  transform: scale(1.1);
+  border-color: #2980b9;
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+}
+
+.thumbnail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.full-size-photo {
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+/* Location Row */
+.location-row {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.location-row:hover {
+  background: rgba(52, 152, 219, 0.15);
+  transform: translateX(4px);
+}
+
+.location-text {
+  text-decoration: underline;
+  color: #3498db !important;
+}
+
+/* Photo Modal Animation */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.full-size-photo {
+  animation: fadeInScale 0.3s ease-out;
+}

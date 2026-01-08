@@ -1,0 +1,78 @@
+.login-content {
+  --background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+  padding: 20px;
+}
+
+.login-logo {
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.garage-icon-large {
+  font-size: 80px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.login-logo h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.login-logo p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+}
+
+.login-input {
+  margin-bottom: 15px;
+}
+
+.login-button {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.error-text {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.error-text p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.demo-credentials {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  text-align: center;
+}
+
+.demo-credentials p {
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+
+
+

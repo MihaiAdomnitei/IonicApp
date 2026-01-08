@@ -1,0 +1,85 @@
+.photo-card {
+  margin: 16px;
+}
+
+.photo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.car-photo {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 16px;
+  background: var(--ion-color-light);
+  border-radius: 8px;
+  border: 2px dashed var(--ion-color-medium);
+}
+
+.retake-photo-button {
+  margin-top: 8px;
+}
+
+.upload-status {
+  display: block;
+  text-align: center;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.location-card {
+  margin: 16px;
+}
+
+.location-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.location-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.location-info {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--ion-border-color);
+}
+
+.location-info p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+/* Animation for photo appearance */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.car-photo {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
